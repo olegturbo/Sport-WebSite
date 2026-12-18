@@ -202,3 +202,14 @@ section {
 }
 
 /* Contacts section form End*/
+
+.form .btn {
+  margin: 1rem 0 0;
+}
+
+.form-status {
+  min-height: 2.4rem;
+  margin-top: 1rem;
+  font-size: 1.8rem;
+  color: var(--yellow-clr);
+}

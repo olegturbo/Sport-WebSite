@@ -5,6 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Alătură-te acum</title>
     <link rel="stylesheet" href="join.css" />
+    <link rel="stylesheet" href="header.css" />
+    <!-- Font awesome link CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
 
     <!-- Font link CSS -->
     <link
@@ -14,6 +20,23 @@
     />
   </head>
   <body>
+    <!-- Header start -->
+    <header>
+      <a href="index.html" class="logo"
+        ><i class="fa-solid fa-dumbbell"></i> Fitness Gym</a
+      >
+
+      <div id="menu-bar" class="fas fa-bars"></div>
+
+      <ul class="navbar">
+        <li><a href="index.html">Acasă</a></li>
+        <li><a href="about.html">Despre</a></li>
+        <li><a href="join.html" aria-current="page">Alătură-te acum</a></li>
+        <li><a href="team.html">Echipă</a></li>
+        <li><a href="contact.html">Contacte</a></li>
+      </ul>
+    </header>
+    <!-- Header end -->
     <!-- Section free training start -->
     <section class="free">
       <div class="content">
@@ -28,7 +51,7 @@
       </div>
       <div class="from-container">
         <!-- <input type="email" id="email" placeholder="Introdu e-mailul tău" /> -->
-        <button class="btn"><a href="contact.html">Contactează-ne</a></button>
+        <a href="contact.html" class="btn">Contactează-ne</a>
       </div>
     </section>
     <!-- Section free training end -->
@@ -110,14 +133,15 @@
       <div class="menu">
         <a href="index.html" class="btn">Acasă</a>
         <a href="about.html" class="btn">Despre</a>
-        <a href="#" class="btn">Alătură-te acum</a>
+        <a href="join.html" class="btn">Alătură-te acum</a>
         <a href="team.html" class="btn">Echipă</a>
         <a href="contact.html" class="btn">Contacte</a>
       </div>
       <h3 class="copyright">
-        Created By<span> Coding With BotnariOleg</span> | All Rights Reserved
+        © 2026 <span>Fitness Gym</span> · Creat de Oleg Botnari
       </h3>
     </section>
     <!-- Footer section end  -->
+    <script src="script.js"></script>
   </body>
 </html>

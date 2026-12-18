@@ -5,6 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Contacte</title>
     <link rel="stylesheet" href="contact.css" />
+    <link rel="stylesheet" href="header.css" />
+    <!-- Font awesome link CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
 
     <!-- Font link CSS -->
     <link
@@ -14,6 +20,23 @@
     />
   </head>
   <body>
+    <!-- Header start -->
+    <header>
+      <a href="index.html" class="logo"
+        ><i class="fa-solid fa-dumbbell"></i> Fitness Gym</a
+      >
+
+      <div id="menu-bar" class="fas fa-bars"></div>
+
+      <ul class="navbar">
+        <li><a href="index.html">Acasă</a></li>
+        <li><a href="about.html">Despre</a></li>
+        <li><a href="join.html">Alătură-te acum</a></li>
+        <li><a href="team.html">Echipă</a></li>
+        <li><a href="contact.html" aria-current="page">Contacte</a></li>
+      </ul>
+    </header>
+    <!-- Header end -->
     <!-- Banner section start  -->
 
     <section class="contacts-banner">
@@ -59,16 +82,36 @@
 
     <!-- Contacts form section start -->
     <section class="get-in-touch">
-      <div class="form">
-        <input type="text" required placeholder="Introduceți numele" />
-        <input type="number" required placeholder="Introduceți numărul" />
+      <form class="form" id="contact-form" novalidate>
+        <input
+          type="text"
+          name="name"
+          required
+          minlength="2"
+          placeholder="Introduceți numele"
+          aria-label="Numele"
+          autocomplete="name"
+        />
+        <input
+          type="tel"
+          name="phone"
+          required
+          pattern="[0-9 +\(\)\-]{6,20}"
+          placeholder="Introduceți numărul"
+          aria-label="Numărul de telefon"
+          autocomplete="tel"
+        />
         <textarea
+          name="message"
           cols="30"
           rows="10"
+          required
           placeholder="Introduceți mesajul"
+          aria-label="Mesajul"
         ></textarea>
-        <button class="btn">Trimite</button>
-      </div>
+        <button type="submit" class="btn">Trimite</button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
     </section>
     <!-- Contacts form section end -->
 
@@ -79,12 +122,13 @@
         <a href="about.html" class="btn">Despre</a>
         <a href="join.html" class="btn">Alătură-te acum</a>
         <a href="team.html" class="btn">Echipă</a>
-        <a href="#" class="btn">Contacte</a>
+        <a href="contact.html" class="btn">Contacte</a>
       </div>
       <h3 class="copyright">
-        Created By<span> Coding With BotnariOleg</span> | All Rights Reserved
+        © 2026 <span>Fitness Gym</span> · Creat de Oleg Botnari
       </h3>
     </section>
     <!-- Footer section end  -->
+    <script src="script.js"></script>
   </body>
 </html>
